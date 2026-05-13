@@ -5,6 +5,10 @@
 docs/2026-05-11-앨범기획-design.md
 docs/2026-05-11-앨범기획-design.pdf
 
+# 계약서 (비공개)
+docs/*계약서*.md
+docs/*계약서*.pdf
+
 # 임시 파일
 *.swp
 *.swo
