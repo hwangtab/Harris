@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# 내부 운영 자료 (단가 협상·예산 분산·운영 디테일 — 비공개)
+docs/2026-05-11-앨범기획-design.md
+docs/2026-05-11-앨범기획-design.pdf
+
+# 임시 파일
+*.swp
+*.swo
+*~
+*.tmp
+
+# 빌드 산출물
+build/
+dist/
+
+# 환경 변수
+.env
+.env.local
